@@ -1,8 +1,12 @@
 ## 1. Stakeholder Management
 **Students:** Record personal details, course enrollment, attendance, and academic progress.
+
 **Teachers:** Manage profiles, schedules, assigned courses, and performance evaluations.
+
 **Parents:** Access to children's academic reports, attendance, and communication with teachers.
+
 **Administrative Staff:** System access for managing courses, finances, and communications.
+
 
 ## 2. Subscription Management
 **Enrollment Process:** Online enrollment options for courses, including student data collection.
